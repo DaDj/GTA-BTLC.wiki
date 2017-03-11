@@ -7,7 +7,7 @@ The Main difference are the weapontype MEELE and GUN.
 ##GUN
 * Name  		[custom name]
 * FireType 	 //General Fire Type of weapon
-          [INSTANT_HIT, MEELE, PROJECTILE, AREA_EFFECT, CAMERA, USE]
+         **[INSTANT_HIT, MEELE, PROJECTILE, AREA_EFFECT, CAMERA, USE]
 * SubFireType //SPECIFIC WEAPONBEHAVIOUR
            [INSTANT_HIT, SHOTGUN, SNIPER, RLANUCHER, RLAUNCHER_HS, FLAMETHROWER, DETONATOR, CAMERA, NONE, GRENADE,  
             MOLOTOV, TEARGAS]
