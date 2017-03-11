@@ -6,8 +6,11 @@ The Main difference are the weapontype MEELE and GUN.
 
 ##GUN
 * Name  		[custom name]
-* FireType 	[INSTANT_HIT, MEELE, PROJECTILE, AREA_EFFECT, CAMERA, USE] //General Fire Type of weapon
-* SubFireType [INSTANT_HIT, SHOTGUN, SNIPER, RLANUCHER, RLAUNCHER_HS, FLAMETHROWER, DETONATOR, CAMERA, NONE, GRENADE, MOLOTOV, TEARGAS] //SPECIFIC WEAPONBEHAVIOUR
+* FireType 	 //General Fire Type of weapon
+          [INSTANT_HIT, MEELE, PROJECTILE, AREA_EFFECT, CAMERA, USE]
+* SubFireType //SPECIFIC WEAPONBEHAVIOUR
+           [INSTANT_HIT, SHOTGUN, SNIPER, RLANUCHER, RLAUNCHER_HS, FLAMETHROWER, DETONATOR, CAMERA, NONE, GRENADE,  
+            MOLOTOV, TEARGAS]
 * Slot		[1-12]			//SLOT Which the weapon will occupy
 * ModelA 		[IDE ID] 		//ID of the modelfile
 * ModelB		[IDE ID] 		//ID of the second modelfile(only used by C4)
@@ -23,8 +26,11 @@ The Main difference are the weapontype MEELE and GUN.
 		Breakouttime[INT]	//just enter 99 
 
 * Animations
-		PlayerAnim	[PLAY_RIFLE, PLAY_NORMAL, PLAY_RPG, PLAY_FLAMETHROWER] //Walk animations for the player
-		WeaponAnim  [rifle,riflebad,python,pythonbad,silenced,colt45,colt45pro,colt_Cop,grenade,shotgunbad,shotgun,sawnoff,sawnoffbad,buddy,uzibad,uzi,rocket,flame,spraycan,goggles] //weapon animgrp
+		PlayerAnim	 //Walk animations for the player
+                       [PLAY_RIFLE, PLAY_NORMAL, PLAY_RPG, PLAY_FLAMETHROWER]
+		WeaponAnim //weapon animgrp
+                         [rifle, riflebad, python, pythonbad, silenced,colt45, colt45pro, colt_Cop, grenade, shotgunbad,
+                         shotgun, sawnoff, sawnoffbad, buddy, uzibad, uzi, rocket, flame, spraycan, goggles] 
 		Movespeed	[FLOAT] //speed while aiming?
 		FireAnim 	[START,END,FIRE] //Frames of weapon fire anim
 		CrouchFireAnim [START,END,FIRE] //frames of weaponfire anim while crouch
