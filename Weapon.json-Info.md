@@ -23,7 +23,7 @@ The Main difference are the weapontype MEELE and GUN.
 ### ModelB	
            //ID of the second modelfile(only used by C4)
            [IDE ID] 		
-### Crosshair
+### CamMode
            //Camera AIM mode
            [3rd_Person, 1st_Sniper, 1st_RPG, 1st_RPG_HEATSEEK, 1st_CAMERA]
 ### AimZoom
